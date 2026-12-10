@@ -85,7 +85,16 @@
   }
   .note strong{color:var(--ink);font-weight:500;}
 
-  footer{padding:0 0 30px;text-align:center;opacity:0;animation:rise 1.4s var(--ease) 6.4s forwards;}
+  .social{
+    max-width:340px;display:flex;flex-direction:column;gap:10px;padding:20px 22px;border-radius:6px;
+    background:rgba(201,209,219,0.05);border:1px solid var(--line);
+    font-size:.86rem;line-height:1.6;color:var(--ink-soft);
+    opacity:0;animation:rise 1.4s var(--ease) 6.4s forwards;
+  }
+  .social p{margin:0;}
+  .social-title{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink);}
+
+  footer{padding:0 0 30px;text-align:center;opacity:0;animation:rise 1.4s var(--ease) 6.8s forwards;}
   footer img{width:90px;height:auto;filter:invert(1);opacity:.55;margin:0 auto;display:block;}
 
   @keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
@@ -129,6 +138,12 @@
       </a>
       <a class="alt" href="https://drive.google.com/file/d/1f6NDn4aUN-TFqEVGuSDttXZYKKq5AXyv/view" target="_blank" rel="noopener">o verlo en Google Drive</a>
       <p class="note">El enlace de descarga está disponible por <strong>30 días</strong> (hasta el 8 de enero de 2027). Te recomendamos descargarlo y guardarlo en tu equipo.</p>
+    </div>
+
+    <div class="social">
+      <p class="social-title">Nos encantó ser parte de este&nbsp;día&nbsp;✨</p>
+      <p>En el transcurso de estas semanas vamos a publicar algunos momentos en nuestro Instagram. Si les gustaría aparecer etiquetados o compartir la publicación en colaboración, mándennos sus usuarios.</p>
+      <p>También nos sirven los de los proveedores que hicieron posible la fiesta (decoración, salón, ambientación, DJ, etc.) para darles el crédito que merecen.</p>
     </div>
   </div>
 </main>
